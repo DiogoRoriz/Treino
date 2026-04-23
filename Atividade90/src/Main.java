@@ -4,7 +4,7 @@ import java.util.Scanner;
 // clique no ícone <icon src="AllIcons.Actions.Execute"/> no gutter.
 public class Main {
 
-    public static void somar(int primeroNumero, int segundoNumero){
+    public static void Somar(int primeroNumero, int segundoNumero){
         int soma = primeroNumero+segundoNumero;
         System.out.println(soma);
     }
@@ -16,6 +16,6 @@ public class Main {
         System.out.println("digite o segundo numero");
         int segundoNumero = scan.nextInt();
 
-        somar(primeiroNumero,segundoNumero);
+        Somar(primeiroNumero,segundoNumero);
     }
 }
