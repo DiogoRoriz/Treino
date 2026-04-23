@@ -45,16 +45,20 @@ public class Main {
     }
 
 
-
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
         System.out.println("Qual o seu salario bruto mensal? (Só digitar valores Positivos)");
         double salarioBruto = scan.nextDouble();
         System.out.println("Quantas horas voce trabalhou este mes? ( Digitar apenas valores positivos!");
         int horasTrabalhadas = scan.nextInt();
+        System.out.println("quantos filhos voce tem?");
+        int QTDfilhos = scan.nextInt();
 
     double salarioLiquido = Salarioliquido(salarioBruto,horasTrabalhadas);
 
+    if (QTDfilhos>0){
+        salarioLiquido = salarioLiquido + (QTDfilhos*550);
+    }
         System.out.println(" salario equivalente a: " +salarioLiquido );
     }
 }
