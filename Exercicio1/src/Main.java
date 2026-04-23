@@ -1,0 +1,59 @@
+import java.util.Scanner;
+
+//TIP Para <b>executar</b> o código, pressione <shortcut actionId="Run"/> ou
+// clique no ícone <icon src="AllIcons.Actions.Execute"/> no gutter.
+public class Main {
+
+    public static double Adicionais(int horasTrabalhadas, double salarioBruto){
+        double resultadoAdicional = 0;
+
+        if(horasTrabalhadas>160){
+            double adicional = salarioBruto/horasTrabalhadas;
+            resultadoAdicional = (horasTrabalhadas- 160) * 0.5;
+        }
+        return resultadoAdicional;
+    }
+
+    public static double Descontos( double salarioBruto){
+        double resultadoDesconto = 0;
+
+        if(salarioBruto >= 800  && salarioBruto <= 1600){
+            double impostoRenda = salarioBruto *0.08;
+            double encargos = salarioBruto * 0.05;
+            resultadoDesconto = impostoRenda + encargos;
+        }
+        if( salarioBruto>1600){
+            double impostoRenda = salarioBruto *0.15;
+            double encargos = salarioBruto * 0.07;
+            resultadoDesconto = impostoRenda + encargos;
+        }
+        return resultadoDesconto;
+    }
+
+    public static double Salarioliquido(double salarioBruto, int horasTrabalhadas){
+
+        double adicionais = Adicionais(horasTrabalhadas,salarioBruto);
+        double descontos = - Descontos(salarioBruto);
+        double resultado = 0;
+
+
+        resultado = ((salarioBruto + adicionais)  + descontos);
+
+
+       return resultado;
+    }
+
+
+
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        System.out.println("Qual o seu salario bruto mensal? (Só digitar valores Positivos)");
+        double salarioBruto = scan.nextDouble();
+        System.out.println("Quantas horas voce trabalhou este mes? ( Digitar apenas valores positivos!");
+        int horasTrabalhadas = scan.nextInt();
+
+    double salarioLiquido = Salarioliquido(salarioBruto,horasTrabalhadas);
+
+        System.out.println(" salario equivalente a: " +salarioLiquido );
+    }
+}
