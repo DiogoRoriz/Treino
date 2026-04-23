@@ -36,10 +36,9 @@ public class Main {
 
         double adicionais = Adicionais(horasTrabalhadas,salarioBruto);
         double descontos = - Descontos(salarioBruto);
-        double resultado = 0;
 
 
-        resultado = ((salarioBruto + adicionais)  + descontos);
+        double resultado = ((salarioBruto + adicionais)  + descontos);
 
 
        return resultado;
