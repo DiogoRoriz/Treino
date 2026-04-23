@@ -9,7 +9,9 @@ public class Main {
 
         if(horasTrabalhadas>160){
             double adicional = salarioBruto/horasTrabalhadas;
-            resultadoAdicional = (horasTrabalhadas- 160) * 0.5;
+             double horasExcedentes = (horasTrabalhadas- 160)  ;
+             double adicionaltotal = adicional+(adicional*0.5) ;
+             resultadoAdicional = adicionaltotal*horasExcedentes;
         }
         return resultadoAdicional;
     }
