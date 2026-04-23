@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+//TIP Para <b>executar</b> o código, pressione <shortcut actionId="Run"/> ou
+// clique no ícone <icon src="AllIcons.Actions.Execute"/> no gutter.
+public class Main {
+
+    public static void somar(int primeroNumero, int segundoNumero){
+        int soma = primeroNumero+segundoNumero;
+        System.out.println(soma);
+    }
+
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        System.out.println("digite o primeiro numero");
+        int primeiroNumero = scan.nextInt();
+        System.out.println("digite o segundo numero");
+        int segundoNumero = scan.nextInt();
+
+        somar(primeiroNumero,segundoNumero);
+    }
+}
