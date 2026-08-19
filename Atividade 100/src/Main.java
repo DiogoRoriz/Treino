@@ -1,7 +1,5 @@
 import java.util.Scanner;
 
-//TIP Para <b>executar</b> o código, pressione <shortcut actionId="Run"/> ou
-// clique no ícone <icon src="AllIcons.Actions.Execute"/> no gutter.
 public class Main {
     public static int Somar(int primeroNumero, int segundoNumero){
         int soma = primeroNumero+segundoNumero;
